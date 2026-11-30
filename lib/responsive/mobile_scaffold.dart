@@ -1,7 +1,6 @@
 import "package:flutter/material.dart";
-import "package:flutter_svg/svg.dart";
 import "package:google_fonts/google_fonts.dart";
-import "package:projetotcc/responsive/navigation_bar.dart";
+import "package:projetotcc/widgets/navigation_bar.dart";
 
 class MobileScaffold extends StatefulWidget {
   const MobileScaffold({super.key});

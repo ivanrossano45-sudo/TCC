@@ -1,8 +1,9 @@
 import "package:flutter/material.dart";
 import "package:google_fonts/google_fonts.dart";
-import "package:projetotcc/pages/home/home_page.dart";
-import "package:projetotcc/pages/messages_page.dart";
-import "package:projetotcc/pages/profile_page.dart";
+import "package:projetotcc/pages/client_interface/home_page.dart";
+import "package:projetotcc/pages/client_interface/messages_page.dart";
+import "package:projetotcc/pages/client_interface/profile_page.dart";
+import "package:projetotcc/widgets/lista.dart";
 import "package:projetotcc/widgets/navigation_bar.dart";
 import "package:projetotcc/widgets/navigation_drawer.dart";
 
@@ -46,6 +47,11 @@ class _TabletScaffoldState extends State<TabletScaffold> {
           ),
         ),
       ),
+      body:Column(
+        children: [
+          pages(context),
+        ],
+      ) ,
       drawer: Drawer(
         width: 240,
         backgroundColor: const Color(0xFF1C2B25),
@@ -64,7 +70,6 @@ class _TabletScaffoldState extends State<TabletScaffold> {
           },
         ),
       ),
-      body: const SizedBox.expand(),
     );
   }
 }

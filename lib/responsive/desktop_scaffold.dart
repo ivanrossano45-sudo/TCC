@@ -1,7 +1,8 @@
 import "package:flutter/material.dart";
-import "package:projetotcc/pages/home/home_page.dart";
-import "package:projetotcc/pages/messages_page.dart";
-import "package:projetotcc/pages/profile_page.dart";
+import "package:projetotcc/pages/client_interface/home_page.dart";
+import "package:projetotcc/pages/client_interface/messages_page.dart";
+import "package:projetotcc/pages/client_interface/profile_page.dart";
+import "package:projetotcc/widgets/lista.dart";
 import "package:projetotcc/widgets/navigation_bar.dart";
 import "package:projetotcc/widgets/navigation_drawer.dart";
 
@@ -26,6 +27,7 @@ class _DesktopScaffoldState extends State<DesktopScaffold> {
       backgroundColor: myBackgroundColor,
       body: Row(
         children: [
+
           Container(
             width: 240,
             decoration: BoxDecoration(color: const Color(0xFF1C2B25)),
@@ -44,6 +46,8 @@ class _DesktopScaffoldState extends State<DesktopScaffold> {
               },
             ),
           ),
+
+      
         ],
       ),
     );

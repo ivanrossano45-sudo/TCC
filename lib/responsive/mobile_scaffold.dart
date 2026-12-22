@@ -2,6 +2,8 @@ import "package:flutter/material.dart";
 import "package:google_fonts/google_fonts.dart";
 import "package:projetotcc/widgets/navigation_bar.dart";
 
+import "../widgets/lista.dart" show pages;
+
 class MobileScaffold extends StatefulWidget {
   const MobileScaffold({super.key});
 
@@ -15,6 +17,7 @@ class _MobileScaffoldState extends State<MobileScaffold> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      
       appBar: AppBar(
         toolbarHeight: 36,
         backgroundColor: myBackgroundColor,
@@ -28,6 +31,12 @@ class _MobileScaffoldState extends State<MobileScaffold> {
          ),
         ),
       backgroundColor:  Color(0xFF23372F),
+      body: Column(
+        children: [
+          pages(context),
+        ],
+      ),
+      
       bottomNavigationBar: myNavigationBar(
         currentIndex: _selectedIndex,
         onTap: (index) {

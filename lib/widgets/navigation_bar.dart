@@ -56,7 +56,6 @@ Widget myNavigationBar({
               BottomNavigationBarItem(
                 icon: navigationIcon("assets/icons/home_icon.svg", 0),
                 label: 'Início',
-                
               ),
 
               BottomNavigationBarItem(

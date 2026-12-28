@@ -24,14 +24,14 @@ Widget pages (BuildContext context){
               {
                 Navigator.pushNamed(context, '/home');
               },
-            child: Text('Tela Explorar'),
+            child: Text('Tela Explorar - Guilherme'),
          ),
             //TELA MENSAGENS Cliente
             TextButton(
              onPressed: () {
                Navigator.pushNamed(context, '/messages');
              },
-             child: Text('Tela Mensagens'),
+             child: Text('Tela Mensagens - Jorge'),
            ),
             //TELA PERFIL Cliente
              
@@ -39,7 +39,7 @@ Widget pages (BuildContext context){
               onPressed: () {
                Navigator.pushNamed(context, '/perfil');
              },
-             child: Text('Tela Perfil'),
+             child: Text('Tela Perfil - Guilherme'),
               ),
       
      //Prestador Interface
@@ -49,7 +49,7 @@ Widget pages (BuildContext context){
               {
                 Navigator.pushNamed(context, '/portofolio');
               },
-            child: Text('Tela portofolio'),
+            child: Text('Tela portofolio - Kelvin'),
               ),
 
              //Tela Configurações               
@@ -58,7 +58,7 @@ Widget pages (BuildContext context){
               {
                 Navigator.pushNamed(context, '/settings');
               },
-              child: Text('Tela Configurações'),
+              child: Text('Tela Configurações - Erwin'),
          ),
 
              //Tela Dashboard
@@ -67,7 +67,7 @@ Widget pages (BuildContext context){
               {
                 Navigator.pushNamed(context, '/dashboard');
               },
-            child: Text('Tela Dashboard'),
+            child: Text('Tela Dashboard - Kelvin'),
               ),
              
              //Tela Publicar
@@ -76,7 +76,7 @@ Widget pages (BuildContext context){
               {
                 Navigator.pushNamed(context, '/publicar');
               },
-            child: Text('Tela Publicar'),
+            child: Text('Tela Publicar - Ivan'),
               ),           
                            
               //Tela Mensagens Prestador
@@ -85,21 +85,21 @@ Widget pages (BuildContext context){
               {
                 Navigator.pushNamed(context, '/mensagens prestador');
               },
-            child: Text('Tela Mensagens Prestador'),
+            child: Text('Tela Mensagens Prestador - Jorge'),
               ),       
              
              //Telas de Login
               TextButton(onPressed:()
               {
                 Navigator.pushNamed(context, '/login');
-              }, child: Text('Tela Login')),
+              }, child: Text('Tela Login - Ivan')),
               
               //Tela Create Account
               TextButton(onPressed:()
               {
                 Navigator.pushNamed(context, '/create_account');
               }, 
-              child: Text('Tela Criar Conta')
+              child: Text('Tela Criar Conta - Ivan')
               ),
               
                ],

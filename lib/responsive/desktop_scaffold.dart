@@ -2,7 +2,6 @@ import "package:flutter/material.dart";
 import "package:projetotcc/pages/client_interface/home_page.dart";
 import "package:projetotcc/pages/client_interface/messages_page.dart";
 import "package:projetotcc/pages/client_interface/profile_page.dart";
-import "package:projetotcc/widgets/lista.dart";
 import "package:projetotcc/widgets/navigation_bar.dart";
 import "package:projetotcc/widgets/navigation_drawer.dart";
 
